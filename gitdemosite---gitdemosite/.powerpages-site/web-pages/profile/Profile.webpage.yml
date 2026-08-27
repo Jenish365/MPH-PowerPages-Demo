@@ -1,0 +1,13 @@
+enablerating: false
+enabletracking: false
+excludefromsearch: false
+hiddenfromsitemap: true
+id: 2260da15-6c25-403b-b3eb-a58b01a8da88
+isroot: true
+name: Profile
+pagetemplateid: 9e540638-7754-45ff-a688-afce7682ba01
+parentpageid: 2955a96f-9798-4378-83fb-48b804714993
+partialurl: profile
+publishingstateid: 9315e9d7-410a-4953-aaaf-962a41cd15db
+sharedpageconfiguration: false
+title: Profile

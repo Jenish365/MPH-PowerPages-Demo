@@ -1,0 +1,16 @@
+accountrelationship: 
+adx_entitypermission_webrole:
+- 8c1ed7a7-5dcf-4847-b3cc-5e4756cdf577
+append: false
+appendto: false
+contactrelationship: 
+create: true
+delete: false
+entitylogicalname: cr082_gitcustomerdata
+entityname: gitCustomer
+id: 43589baa-c8e1-46ef-bc9a-2f34573a9351
+parententitypermission: 
+parentrelationship: 
+read: true
+scope: 756150000
+write: false

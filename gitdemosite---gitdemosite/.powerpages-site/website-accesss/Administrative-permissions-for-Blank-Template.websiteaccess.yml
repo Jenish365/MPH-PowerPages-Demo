@@ -1,0 +1,8 @@
+adx_websiteaccess_webrole:
+- f27961b5-b00f-49bd-a717-5b218f0406be
+id: 4fca43ed-d500-4aef-bb7c-3470c0500b5b
+managecontentsnippets: true
+managesitemarkers: true
+manageweblinksets: true
+name: Administrative permissions for Blank Template
+previewunpublishedentities: true

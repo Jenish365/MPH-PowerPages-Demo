@@ -1,0 +1,4 @@
+description: Specifies the default value for the SameSite attribute on HTTP cookies set by the portal.
+id: 6c53c70d-3ef4-4328-9c6d-2ee8dd25137b
+name: HTTP/SameSite/Default
+value: Lax

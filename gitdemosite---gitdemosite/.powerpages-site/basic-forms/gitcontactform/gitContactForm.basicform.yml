@@ -1,0 +1,26 @@
+attachfilelabel: ''
+attachfilemaxsize: 
+attachfilestoragelocation: 756150000
+captcharequired: false
+containername: ''
+entityname: cr082_gitcustomerdata
+entitypermissionsenabled: true
+formname: gitContactForm
+hideformonsuccess: false
+id: 46276a21-bc86-4d4e-9349-22cd1f89ecd9
+maximumnooffiles: 5
+mode: 100000000
+name: gitContactForm
+onsuccess: 756150000
+recordidquerystringparametername: 
+redirecturl: 
+redirectwebpage: 
+showcaptchaforauthenticatedusers: false
+storageaccountname: ''
+successmessage: >-
+  [
+    {
+      "LCID": 1033,
+      "Value": "successfully"
+    }
+  ]
